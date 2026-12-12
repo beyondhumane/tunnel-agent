@@ -1,3 +1,6 @@
+> [!WARNING]
+> **This project is archived and no longer maintained.** It will not receive updates, bug fixes, or support. Use it at your own risk, or fork it if you want to keep it alive.
+
 <p align="center">
   <img src="src/TunnelAgent.Avalonia/Assets/logo.png" width="128" height="128" alt="Tunnel Agent Icon">
 </p>
